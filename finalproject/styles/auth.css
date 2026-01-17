@@ -1,0 +1,218 @@
+/* Define global CSS variables that control colors used across the page */
+:root{
+
+  /* Background color for the entire page */
+  --bg:#1e1e1e;
+
+  /* Background color for cards and panels */
+  --panel:#2a2a2a;
+
+  /* Standard border color used throughout the UI */
+  --border:#333333;
+
+  /* Primary text color */
+  --text:#eaeaea;
+
+  /* Muted text color for labels and secondary text */
+  --muted:#9e9e9e;
+
+  /* Accent color used for buttons and links */
+  --teal:#1abc9c;
+}
+
+/* Style the main body element */
+body{
+
+  /* Remove default browser margin */
+  margin:0;
+
+  /* Apply the global background color */
+  background:var(--bg);
+
+  /* Apply the primary text color */
+  color:var(--text);
+
+  /* Set the default font for the page */
+  font-family:Arial;
+}
+
+/* Wrapper that centers authentication content on screen */
+.auth_wrap{
+
+  /* Make the wrapper span the full viewport width */
+  width:100vw;
+
+  /* Make the wrapper span the full viewport height */
+  height:100vh;
+
+  /* Use flexbox for centering */
+  display:flex;
+
+  /* Vertically center the content */
+  align-items:center;
+
+  /* Horizontally center the content */
+  justify-content:center;
+}
+
+/* Card container for authentication forms */
+.auth_card{
+
+  /* Set a fixed card width */
+  width:520px;
+
+  /* Limit width on smaller screens */
+  max-width:92vw;
+
+  /* Apply panel background color */
+  background:var(--panel);
+
+  /* Add a subtle border around the card */
+  border:1px solid var(--border);
+
+  /* Add inner spacing */
+  padding:28px;
+}
+
+/* Title text inside authentication cards */
+.auth_title{
+
+  /* Set the font size for the title */
+  font-size:22px;
+
+  /* Make the title bold */
+  font-weight:800;
+
+  /* Add spacing below the title */
+  margin-bottom:18px;
+}
+
+/* Label text above form inputs */
+.auth_label{
+
+  /* Set a smaller font size */
+  font-size:13px;
+
+  /* Use muted text color */
+  color:var(--muted);
+
+  /* Add spacing above the label */
+  margin-top:12px;
+
+  /* Add spacing below the label */
+  margin-bottom:6px;
+}
+
+/* Input fields for authentication forms */
+.auth_input{
+
+  /* Make the input span the full container width */
+  width:100%;
+
+  /* Add inner padding for comfortable typing */
+  padding:12px 12px;
+
+  /* Set a dark input background */
+  background:#141414;
+
+  /* Add a border around the input */
+  border:1px solid var(--border);
+
+  /* Apply the primary text color */
+  color:var(--text);
+
+  /* Ensure padding is included in width calculations */
+  box-sizing:border-box;
+}
+
+/* Button used for submitting authentication forms */
+.auth_btn{
+
+  /* Add spacing above the button */
+  margin-top:18px;
+
+  /* Make the button span the full width */
+  width:100%;
+
+  /* Add padding for better click area */
+  padding:12px 12px;
+
+  /* Apply the accent color background */
+  background:var(--teal);
+
+  /* Set dark text color for contrast */
+  color:#101010;
+
+  /* Remove the default border */
+  border:none;
+
+  /* Change cursor to pointer on hover */
+  cursor:pointer;
+
+  /* Make the button text bold */
+  font-weight:800;
+}
+
+/* Message box for errors or information */
+.auth_msg{
+
+  /* Set a dark background for the message box */
+  background:#141414;
+
+  /* Add a border around the message */
+  border:1px solid var(--border);
+
+  /* Add inner padding */
+  padding:12px;
+
+  /* Add spacing below the message */
+  margin-bottom:12px;
+}
+
+/* Box used to display the user key */
+.key_box{
+
+  /* Make the box span the full width */
+  width:100%;
+
+  /* Add padding for readability */
+  padding:14px;
+
+  /* Set a dark background */
+  background:#141414;
+
+  /* Add a border around the box */
+  border:1px solid var(--border);
+
+  /* Make the text bold */
+  font-weight:800;
+
+  /* Add spacing between characters */
+  letter-spacing:1px;
+
+  /* Ensure padding is included in width calculations */
+  box-sizing:border-box;
+
+  /* Add spacing above the box */
+  margin-top:12px;
+}
+
+/* Row that contains navigation links */
+.auth_linkrow{
+
+  /* Add spacing above the link row */
+  margin-top:14px;
+
+  /* Center align the link text */
+  text-align:center;
+}
+
+/* Style links inside the authentication link row */
+.auth_linkrow a{
+
+  /* Apply the accent color */
+  color:var(--teal);
+
+  /* Remove underline from links */
+  text-decoration:none;
+}

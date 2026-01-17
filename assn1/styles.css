@@ -1,0 +1,435 @@
+/* Applies box-sizing to all elements and pseudo-elements */
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+/* Resets margins and sets default font and colors */
+html, body {
+  margin: 0;
+  padding: 0;
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+  background: #1a0000;
+  color: #f8d7d7;
+}
+
+/* Centers and limits the width of main content */
+.container {
+  max-width: 920px;
+  margin: 0 auto;
+  padding: 24px;
+}
+
+/* Styles the navigation bar */
+nav {
+  background: #2a0000;
+  border-bottom: 1px solid #660000;
+}
+
+/* Aligns navigation items using flexbox */
+nav .inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 24px;
+}
+
+/* Styles links inside navigation */
+nav a {
+  color: #ffb6a6;
+  text-decoration: none;
+  padding: 8px 12px;
+  border-radius: 8px;
+  font-weight: 600;
+  transition: background .2s ease;
+}
+
+/* Adds hover and focus background for nav links */
+nav a:hover,
+nav a:focus {
+  background: #400000;
+}
+
+/* Styles brand or logo text */
+.brand {
+  font-weight: 800;
+  color: #ff6f3c;
+  letter-spacing: .5px;
+}
+
+/* Styles hero section */
+.hero {
+  max-width: 1100px;
+  margin: 22px auto 0;
+  padding: 0 24px;
+}
+
+/* Styles hero image */
+.hero-img {
+  width: 100%;
+  height: 340px;
+  object-fit: cover;
+  border-radius: 16px;
+  display: block;
+  box-shadow: 0 10px 28px rgba(255, 59, 59, .25);
+  border: 1px solid #660000;
+}
+
+/* Styles card containers */
+.card {
+  background: #200000;
+  border: 1px solid #660000;
+  border-radius: 14px;
+  padding: 28px;
+  box-shadow: 0 0 18px rgba(255, 0, 0, 0.18);
+  transition: transform .12s ease, box-shadow .2s ease, border-color .2s ease;
+}
+
+/* Adds hover effect to cards */
+.card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 14px 28px rgba(255, 59, 59, .26);
+  border-color: #802222;
+}
+
+/* Adds margin to welcome section */
+.welcome {
+  margin: 22px auto 10px;
+}
+
+/* Capitalizes text for headers and labels */
+h1, h2, h3, legend, th, label {
+  text-transform: capitalize;
+}
+
+/* Styles headers and legends */
+h1, h2, h3, legend {
+  margin: 0 0 12px;
+  color: #ff8c66;
+}
+
+/* Styles lead text paragraphs */
+.lead {
+  color: #f5b3a3;
+  line-height: 1.7;
+  margin-bottom: 12px;
+}
+
+/* Grid layout for forms */
+.form-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 12px;
+}
+
+/* Styles form labels */
+label {
+  font-weight: 600;
+  margin-bottom: 5px;
+}
+
+/* Styles inputs, selects, and textareas */
+input,
+select,
+textarea {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #993333;
+  border-radius: 8px;
+  background: #300000;
+  color: #ffe6e6;
+  max-width: 100%;
+}
+
+/* Focus effect for inputs */
+input:focus,
+select:focus,
+textarea:focus {
+  outline: 2px solid #ff3b3b;
+  border-color: #ff3b3b;
+}
+
+/* Custom styling for dropdown menus */
+select {
+  appearance: none;
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' fill='white' height='18' width='18' viewBox='0 0 24 24'><path d='M7 10l5 5 5-5z'/></svg>");
+  background-repeat: no-repeat;
+  background-position: right 10px center;
+  padding-right: 38px;
+}
+
+/* Styles radio group container */
+.radio-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  border: 1px solid #660000;
+  padding: 12px;
+  border-radius: 10px;
+  background: #250000;
+}
+
+/* Styles individual radio items */
+.radio-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+  color: #ffd9d9;
+  transition: background .15s ease;
+  border-radius: 8px;
+  padding: 6px 8px;
+}
+
+/* Hover background for radio items */
+.radio-item:hover {
+  background: #2c0000;
+}
+
+/* Custom design for radio buttons */
+.radio-item input[type="radio"] {
+  appearance: none;
+  width: 18px;
+  height: 18px;
+  border: 2px solid #ff5c33;
+  border-radius: 50%;
+  background: transparent;
+  cursor: pointer;
+  transition: background .2s ease, box-shadow .2s ease;
+}
+
+/* Style for selected radio button */
+.radio-item input[type="radio"]:checked {
+  background: radial-gradient(circle at center, #ff5c33 45%, transparent 46%);
+  box-shadow: 0 0 4px #ff5c33;
+}
+
+/* Aligns and centers consent checkbox area */
+.consent {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Styles consent label */
+.consent label {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  margin: 0;
+}
+
+/* Custom checkbox design */
+input[type="checkbox"] {
+  appearance: none;
+  width: 18px;
+  height: 18px;
+  border: 2px solid #ff5c33;
+  border-radius: 4px;
+  background: #300000;
+  position: relative;
+  cursor: pointer;
+  transition: all .2s ease;
+}
+
+/* Checked checkbox appearance */
+input[type="checkbox"]:checked {
+  background: #ff5c33;
+  box-shadow: 0 0 6px #ff5c33;
+}
+
+/* Checkmark symbol inside checked box */
+input[type="checkbox"]:checked::after {
+  content: '✔';
+  position: absolute;
+  top: -2px;
+  left: 2px;
+  font-size: 14px;
+  color: white;
+}
+
+/* Styles error text */
+small.error {
+  color: #ff6666;
+  display: none;
+}
+
+/* Styles buttons */
+.button {
+  background: #ff3b3b;
+  color: #fff;
+  border: none;
+  padding: 12px 18px;
+  border-radius: 12px;
+  cursor: pointer;
+  font-weight: 800;
+  box-shadow: 0 6px 16px rgba(255, 59, 59, 0.4);
+  transition: transform .08s ease, box-shadow .15s ease, background .15s ease;
+}
+
+/* Hover effect for buttons */
+.button:hover {
+  background: #e03030;
+  box-shadow: 0 10px 20px rgba(255, 80, 80, 0.5);
+}
+
+/* Active press effect for buttons */
+.button:active {
+  transform: scale(0.97);
+}
+
+/* Invalid field styling */
+input.invalid,
+select.invalid,
+textarea.invalid {
+  border-color: #ff6666;
+  box-shadow: 0 0 0 1px #ff6666;
+}
+
+/* Secondary button style for confirm page */
+.button.button-secondary {
+  background: transparent;
+  color: #ffb6a6;
+  border: 1px solid #ffb6a6;
+  box-shadow: none;
+  margin-left: 8px;
+}
+
+.button.button-secondary:hover {
+  background: rgba(255, 182, 166, 0.1);
+}
+
+/* Next trip countdown panel */
+#tripPanel {
+  margin-top: 16px;
+  padding: 18px;
+  border-radius: 12px;
+  background: #240000;
+  border: 1px solid #662222;
+  text-align: center;
+}
+
+/* Styles the main countdown text that shows days hours minutes and seconds */
+.countdown-main {
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: #ffb6a6;
+  margin: 0 0 6px;
+}
+
+/* Styles the smaller status message under the countdown */
+.countdown-note {
+  margin: 0;
+  color: #f5b3a3;
+}
+
+/* Container layout for the two columns: launch details and countdown panel */
+.trip-layout {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 18px;
+  margin-top: 10px;
+}
+
+/* Styles each block: scheduled launch and countdown status */
+.trip-block {
+  background: #240000;
+  border-radius: 12px;
+  border: 1px solid #662222;
+  padding: 18px;
+}
+
+/* Styles the launch date text */
+.trip-date {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: #ffb6a6;
+  margin: 0 0 4px;
+}
+
+/* Styles the launch time text */
+.trip-time {
+  margin: 0 0 8px;
+  color: #f5b3a3;
+}
+
+/* Styles the informational note under the launch time */
+.trip-note {
+  margin: 0 0 10px;
+  color: #f5b3a3;
+}
+
+/* Styles the list of preparation steps */
+.trip-steps {
+  margin: 10px 0 0;
+  padding-left: 18px;
+  color: #f5b3a3;
+}
+
+/* Styles each list item inside the preparation steps */
+.trip-steps li {
+  margin-bottom: 4px;
+}
+
+/* simple two column layout on wider screens */
+@media (min-width: 720px) {
+  .trip-layout {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+/* Styles tables */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 8px;
+}
+
+/* Table cell spacing and borders */
+th, td {
+  text-align: left;
+  padding: 10px 12px;
+  border-bottom: 1px solid #660000;
+}
+
+/* Styles table headers */
+th {
+  color: #ffb6a6;
+}
+
+/* Footer styling */
+footer {
+  color: #f5b3a3;
+  text-align: center;
+  padding: 24px 10px;
+}
+
+/* Styles confirmation title container */
+.ok-title {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* Styles the checkmark icon in confirmation */
+.ok-mark {
+  background: #ff3b3b;
+  color: white;
+  font-weight: 800;
+  border-radius: 50%;
+  width: 26px;
+  height: 26px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 0 6px #ff3b3b;
+}
+
+/* Simple alert box used for login messages */
+.alert {
+  margin: 0 0 12px;
+  padding: 10px 12px;
+  border-radius: 10px;
+  background: #400000;
+  border: 1px solid #ff6666;
+  color: #ffcccc;
+}
